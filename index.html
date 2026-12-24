@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Custo de Viagem de Carro, Pedágio e Divisão | Viagem Clara</title>
-  <meta name="description" content="Calcule combustível, pedágios, divisão por pessoa e tempo de estrada com paradas para sua viagem de carro. Grátis e sem cadastro.">
+  <title>Calculadora de Viagem de Carro: Custos e Tempo</title>
+  <meta name="description" content="Planeje custos de viagem de carro: estime combustível, pedágios e extras, divida entre pessoas e calcule o tempo com paradas. Use seus dados.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Custo de Viagem de Carro, Pedágio e Divisão | Viagem Clara">
-  <meta property="og:description" content="Calcule combustível, pedágios, divisão por pessoa e tempo de estrada com paradas para sua viagem de carro. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora de Viagem de Carro: Custos e Tempo">
+  <meta property="og:description" content="Planeje custos de viagem de carro: estime combustível, pedágios e extras, divida entre pessoas e calcule o tempo com paradas. Use seus dados.">
   <meta property="og:url" content="https://ferramentasonline.site/viagem/">
   <link rel="canonical" href="https://ferramentasonline.site/viagem/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/viagem/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/viagem/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/viagem/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Custo de Viagem de Carro, Pedágio e Divisão — ferramenta online gratuita em ferramentasonline.site/viagem/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/viagem/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como calcular o custo de uma viagem de carro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A ferramenta estima combustível pela distância total dividida pelo consumo (km/L), vezes o preço por litro, e soma pedágios e extras informados. Se marcar ida e volta, dobra distância e pedágios; informe os extras como o total de todo o trajeto. O resultado pode ser dividido pelo número de pessoas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A calculadora encontra a rota e o valor dos pedágios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Informe a distância, o valor dos pedágios e os extras. O app não consulta mapas, rotas, concessionárias ou tarifas; confirme o trajeto e os valores antes de viajar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O tempo estimado considera trânsito e condições da estrada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. É uma estimativa matemática com a distância, a velocidade média e a quantidade/duração de paradas informadas. Trânsito, clima, obras, relevo e outras condições podem alterar o tempo real."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -106,6 +138,14 @@
   <a href="/viagem/como-calcular-tempo-de-viagem-e-paradas/"><strong>Como calcular tempo de viagem e paradas</strong><span>Diferença entre velocidade da placa e velocidade média real na rodovia.</span></a>
   <a href="/viagem/quantos-tanques-de-combustivel-para-viajar/"><strong>Quantos tanques de combustível para viajar</strong><span>Como estimar autonomia do tanque e planejar paradas com reserva.</span></a>
 </div></section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre custos de viagem de carro</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como calcular o custo de uma viagem de carro?</summary><p>A ferramenta estima combustível pela distância total dividida pelo consumo (km/L), vezes o preço por litro, e soma pedágios e extras informados. Se marcar ida e volta, dobra distância e pedágios; informe os extras como o total de todo o trajeto. O resultado pode ser dividido pelo número de pessoas.</p></details>
+    <details><summary>A calculadora encontra a rota e o valor dos pedágios?</summary><p>Não. Informe a distância, o valor dos pedágios e os extras. O app não consulta mapas, rotas, concessionárias ou tarifas; confirme o trajeto e os valores antes de viajar.</p></details>
+    <details><summary>O tempo estimado considera trânsito e condições da estrada?</summary><p>Não. É uma estimativa matemática com a distância, a velocidade média e a quantidade/duração de paradas informadas. Trânsito, clima, obras, relevo e outras condições podem alterar o tempo real.</p></details>
+  </div>
+</section>
 </main>
 <footer class="bottom no-print"><div class="wrap"><section aria-label="Mais ferramentas do dia a dia"><h2>Mais ferramentas do dia a dia</h2><nav class="more" aria-label="Ferramentas relacionadas"><a href="https://ferramentasonline.site/combustivel/">Combustível Claro</a><a href="https://ferramentasonline.site/proporcao/">Proporção Clara</a><a href="https://ferramentasonline.site/prazo/">Prazo Claro</a><a class="all" href="https://ferramentasonline.site/">Ver todas as ferramentas</a></nav></section><div class="fine"><span>Viagem Clara — Estimativa informativa no navegador</span><nav aria-label="Links úteis"><a href="/viagem/">Calculadora</a><a href="/viagem/como-calcular-gasto-de-viagem-de-carro/">Gasto de viagem</a><a href="/viagem/como-dividir-gasolina-e-pedagio-entre-amigos/">Dividir despesas</a><a href="/viagem/como-calcular-tempo-de-viagem-e-paradas/">Tempo e paradas</a><a href="/viagem/quantos-tanques-de-combustivel-para-viajar/">Autonomia e tanques</a></nav></div></div></footer>
 </body>
